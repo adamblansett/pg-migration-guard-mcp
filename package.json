@@ -1,0 +1,52 @@
+{
+  "name": "@adamblansett/pg-migration-guard-mcp",
+  "version": "1.0.0",
+  "publishConfig": {
+    "access": "public"
+  },
+  "description": "Zero-dependency CLI and stdio MCP server for PostgreSQL zero-downtime migration linting, safe SQL rewrites, EXPLAIN index analysis, and pgvector HNSW RAM sizing.",
+  "type": "module",
+  "main": "./src/analyzer.mjs",
+  "bin": {
+    "pg-migration-guard": "bin/cli.mjs",
+    "pg-migration-guard-mcp": "bin/mcp.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "smithery.yaml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/cli.mjs",
+    "mcp": "node bin/mcp.mjs",
+    "check": "node --check bin/cli.mjs && node --check bin/mcp.mjs && node --check src/analyzer.mjs && node --check src/formatters.mjs && node --check src/mcp.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adamblansett/pg-migration-guard-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "postgres",
+    "postgresql",
+    "pgvector",
+    "migrations",
+    "ddl",
+    "zero-downtime",
+    "explain",
+    "cli"
+  ],
+  "author": {
+    "name": "Adam Blansett",
+    "url": "https://adamblansett.com"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/adamblansett/pg-migration-guard-mcp",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
