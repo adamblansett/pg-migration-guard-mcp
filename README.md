@@ -1,5 +1,9 @@
 # pg-migration-guard-mcp
 
+[![npm version](https://img.shields.io/npm/v/@adamblansett/pg-migration-guard-mcp.svg)](https://www.npmjs.com/package/@adamblansett/pg-migration-guard-mcp)
+[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-active-brightgreen)](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.adamblansett/pg-migration-guard-mcp)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 > Zero-dependency CLI and stdio MCP server for PostgreSQL zero-downtime migration linting, safe SQL rewrites, EXPLAIN index analysis, and `pgvector` HNSW RAM sizing.
 
 ## Exposed MCP Tools (`stdio`)
@@ -43,6 +47,13 @@ Or run directly from GitHub:
 ```bash
 node bin/cli.mjs ./migrations --fail-on high
 ```
+
+## Need a Full 48-Hour Production Readiness Audit?
+
+Shipping schema changes against high-traffic production PostgreSQL? Pair automated DDL linting with a human-led architecture, indexing, and zero-downtime reliability audit:
+
+- **Self-Serve Audit Portal:** [https://audit.adamblansett.com/](https://audit.adamblansett.com/)
+- **Fixed-Fee Architecture & Security Stabilization:** [https://adamblansett.com/audit/](https://adamblansett.com/audit/)
 
 ## License
 
