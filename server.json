@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.adamblansett/pg-migration-guard-mcp",
+  "description": "Zero-downtime PostgreSQL migration linter (PG-001..012), SQL rewriter, and EXPLAIN.",
+  "repository": {
+    "url": "https://github.com/adamblansett/pg-migration-guard-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@adamblansett/pg-migration-guard-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "--mcp"
+        }
+      ]
+    }
+  ]
+}

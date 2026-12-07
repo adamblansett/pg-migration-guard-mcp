@@ -1,6 +1,7 @@
 {
   "name": "@adamblansett/pg-migration-guard-mcp",
   "version": "1.0.0",
+  "mcpName": "io.github.adamblansett/pg-migration-guard-mcp",
   "publishConfig": {
     "access": "public"
   },
@@ -15,6 +16,7 @@
     "bin",
     "src",
     "smithery.yaml",
+    "server.json",
     "README.md",
     "LICENSE"
   ],
