@@ -6,6 +6,9 @@
 
 > Zero-dependency CLI and stdio MCP server for PostgreSQL zero-downtime migration linting, safe SQL rewrites, EXPLAIN index analysis, and `pgvector` HNSW RAM sizing.
 
+> **Important Migration Safety Disclaimer (Test in Staging & Back Up First):**
+> `pg-migration-guard-mcp` is an automated PostgreSQL migration linting and sizing aid provided **"as is"**, without warranty of any kind, under the MIT License. Checks and SQL rewrite suggestions **do not guarantee zero-downtime safety, index optimality, or prevention of data loss**; always test in staging and maintain verified backups before production DDL changes.
+
 ## Exposed MCP Tools (`stdio`)
 
 | Tool | What it does |
