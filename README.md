@@ -8,6 +8,8 @@
 
 > **Important Migration Safety Disclaimer (Test in Staging & Back Up First):**
 > `pg-migration-guard-mcp` is an automated PostgreSQL migration linting and sizing aid provided **"as is"**, without warranty of any kind, under the MIT License. Checks and SQL rewrite suggestions **do not guarantee zero-downtime safety, index optimality, or prevention of data loss**; always test in staging and maintain verified backups before production DDL changes.
+> **AI & Automated Output Notice:** AI models and automated tools can make mistakes—outputs may be inaccurate, incomplete, outdated, or hallucinated and do not constitute financial, investment, accounting, tax, legal, or other professional advice. Always verify results independently with a qualified professional before acting or relying on them.
+> **No Liability (Use at Your Own Risk):** Neither the author nor any contributors shall be held liable for any direct, indirect, incidental, consequential, financial, or other damages, losses, penalties, or decisions arising from the use of or reliance on this software or its outputs.
 
 ## Exposed MCP Tools (`stdio`)
 
